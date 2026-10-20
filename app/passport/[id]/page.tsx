@@ -22,6 +22,7 @@ import {
   Info,
 } from 'lucide-react'
 import { mockProducts, mockFAQs } from '@/lib/mock-data'
+import { ConsultationWidget } from '@/components/consultation-widget'
 
 interface PageProps {
   params: Promise<{ id: string }>
@@ -79,14 +80,14 @@ export default async function ProductPassportPage({ params }: PageProps) {
                 className="object-cover"
                 priority
               />
-              {/* KozmoScore Overlay */}
+              {/* Şeffaflık & Doğrulama Skoru Overlay */}
               <div className="absolute bottom-4 left-4 right-4">
                 <div className="flex items-center justify-center gap-2 rounded-2xl bg-card/95 backdrop-blur-sm px-4 py-3 shadow-lg border border-border/50">
                   <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10">
                     <Sparkles className="h-5 w-5 text-primary" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground">KozmoScore</p>
+                    <p className="text-xs text-muted-foreground">Şeffaflık & Doğrulama Skoru</p>
                     <p className="text-xl font-bold text-primary">{product.kozmoScore}/100</p>
                   </div>
                 </div>
@@ -118,6 +119,12 @@ export default async function ProductPassportPage({ params }: PageProps) {
         </div>
 
         {/* Content Sections */}
+        <div className="mx-auto max-w-lg px-4 pb-4">
+          <div className="rounded-2xl border border-primary/15 bg-primary/5 p-4 text-sm leading-6 text-muted-foreground">
+            <p className="font-medium text-foreground">Doğrulama hakkında</p>
+            KozmoProof, sunulan ürün bilgileri ile destekleyici kaynakların tutarlılığını gösterir. Resmî ürün onayı veya tıbbi uygunluk belgesi yerine geçmez.
+          </div>
+        </div>
         <div className="mx-auto max-w-lg px-4 space-y-4">
           {/* Bu ürün ne işe yarar? */}
           <section className="rounded-2xl border border-border/50 bg-card p-5 shadow-sm">
@@ -285,6 +292,7 @@ export default async function ProductPassportPage({ params }: PageProps) {
           </div>
         </div>
       </div>
+      <ConsultationWidget />
     </div>
   )
 }

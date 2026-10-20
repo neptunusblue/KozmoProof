@@ -27,7 +27,7 @@ import {
 
 const menuItems = [
   {
-    title: 'Dashboard',
+    title: 'Genel Bakış',
     href: '/dashboard',
     icon: LayoutDashboard,
     badge: null,

@@ -220,7 +220,7 @@ export default function DashboardPage() {
                 <TableRow>
                   <TableHead>Ürün</TableHead>
                   <TableHead className="text-right">QR Tarama</TableHead>
-                  <TableHead className="text-right">KozmoScore</TableHead>
+                  <TableHead className="text-right">Şeffaflık Skoru</TableHead>
                   <TableHead className="text-right">Trust Rate</TableHead>
                   <TableHead className="text-right">İşlem</TableHead>
                 </TableRow>

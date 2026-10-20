@@ -33,7 +33,7 @@ export default function ProductsPage() {
                 fill
                 className="object-cover transition-transform group-hover:scale-105"
               />
-              {/* KozmoScore Badge */}
+              {/* Şeffaflık Skoru Badge */}
               <div className="absolute top-3 left-3">
                 <Badge className="bg-card/95 text-foreground shadow-lg border border-border/50 gap-1.5 px-2.5 py-1">
                   <Sparkles className="h-3.5 w-3.5 text-primary" />

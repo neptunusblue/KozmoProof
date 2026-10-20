@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'KozmoProof - AI Destekli Dijital Ürün Pasaportu',
+  title: 'KozmoProof — Ürün Şeffaflığı ve Güven Sinyalleri',
   description: 'Kozmetik ürünlerinde güveni dijital pazarlama performansına dönüştüren AI destekli dijital ürün pasaportu ve pazaryeri pazarlama motoru.',
   generator: 'v0.app',
   icons: {
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#c4917a',
+  themeColor: '#7b3f46',
   width: 'device-width',
   initialScale: 1,
 }
